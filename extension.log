@@ -1,0 +1,13 @@
+F1-normal sat
+[$const_first = 127,
+ $const_second = False,
+ $const_second_0 = False]
+F1-poison unsat
+P4-reverse-normal unsat
+P4-reverse-poison sat
+[$const_second_0 = False, $const_second = True]
+kb-good unsat
+kb-bad sat
+x=0001 zx=1110 ox=0000
+y=1110 zy=0001 oy=0000
+OR=1111 bad-zero=1111

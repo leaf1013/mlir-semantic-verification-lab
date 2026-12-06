@@ -1,0 +1,16 @@
+case,z3,violations,model_x
+F0,unsat,0,
+F1,sat,1,127
+F2,unsat,0,
+F3,sat,1,255
+F4,unsat,0,
+F5,sat,1,255
+F6,sat,1,127
+A0,unsat,0,
+A1,unsat,0,
+A2,sat,1,127
+P1,unsat,0,
+P2,unsat,0,
+P3,sat,255,255
+P4,unsat,0,
+P5,unsat,0,

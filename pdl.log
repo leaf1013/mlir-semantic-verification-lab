@@ -1,0 +1,5 @@
+or-general sat
+[$tmp_0 = pair(1, False),
+ $tmp_1 = pair(0, False),
+ $tmp = False]
+or-same unsat

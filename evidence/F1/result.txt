@@ -1,0 +1,6 @@
+$ xdsl-tv -opt before.mlir after.mlir
+Z3 sat
+[$const_first = 127,
+ $const_second = False,
+ $const_second_0 = False]
+concrete violations = 1

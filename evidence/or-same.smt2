@@ -1,0 +1,6 @@
+(declare-datatypes ((Pair 2)) ((par (X Y) ((pair (first X) (second Y))))))
+(declare-const $tmp Bool)
+(declare-const $tmp_0 (Pair (_ BitVec 32) Bool))
+(assert (let (($tmp_1 (pair (bvor (first $tmp_0) (first $tmp_0)) (or (second $tmp_0) (second $tmp_0))))) 
+  (not (or $tmp (and (not $tmp) (=> (not (second $tmp_1)) (and (= (first $tmp_1) (first $tmp_0)) (not (second $tmp_0)))))))))
+(check-sat)

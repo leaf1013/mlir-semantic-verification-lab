@@ -1,0 +1,7 @@
+{
+  "xdsl": "0.48.3",
+  "z3-solver": "4.15.1.0",
+  "xdsl-smt": "0.0.0",
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

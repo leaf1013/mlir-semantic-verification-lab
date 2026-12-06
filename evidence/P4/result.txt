@@ -1,0 +1,4 @@
+$ xdsl-tv -opt before.mlir after.mlir
+Z3 unsat
+
+concrete violations = 0

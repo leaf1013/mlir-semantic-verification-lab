@@ -1,0 +1,17 @@
+(declare-datatypes ((Pair 2)) ((par (X Y) ((pair (first X) (second Y))))))
+(declare-const $const_first_first Int)
+(declare-const $const_first_second (_ BitVec 64))
+(declare-const $const_second Bool)
+(declare-const $const_first (Array Int (Pair (Array (_ BitVec 64) (Pair (_ BitVec 8) Bool))
+ (Pair (_ BitVec 64) Bool)))
+)
+(declare-const $const_second_0 Bool)
+(assert false)
+
+(assert (= $const_first_second (_ bv0 64)))
+(assert (= $const_first_first 0))
+(assert (= (first (second (select $const_first 0))) (_ bv4 64)))
+(assert (not $const_second))
+(assert (not $const_second_0))
+
+(check-sat)
